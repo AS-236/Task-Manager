@@ -2,7 +2,6 @@
 
 A modern, full-stack task management application built with React and FastAPI. Features a sleek dark-themed UI with glassmorphism design, complete user authentication, and comprehensive task management capabilities.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.104-009688?logo=fastapi)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
@@ -245,14 +244,6 @@ When the backend is running, interactive API docs are available at:
 - [ ] Use environment variables for all sensitive data
 - [ ] Enable HTTPS in production
 - [ ] Set up database backups
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📄 License
 
